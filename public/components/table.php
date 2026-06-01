@@ -16,7 +16,7 @@
 
     while($linha = $resultadoTodosUsuarios->fetch_assoc()){
 
-    // o fetch assoc
+    
 
         echo "  <tr>
                     <td>". $linha['id'] . "</td>
@@ -24,7 +24,7 @@
                     <td>". $linha['senha'] . "</td>
                 </tr>
         ";
-
+     //Vai mostrar o id, nesse caso um número de 1 até indeterminado, o usuario e a senha determinados pelo cadastro.
     }
     
     ?>
